@@ -1,3 +1,9 @@
+\## 01.12.2026
+
+* Task for further formal refinement: recheck authors list carefully
+
+
+
 \## 28.11.2026
 
 * study.llm\_intervention.other\_prompting\_technique\_specification very often has role prompting -> interesting finding -> I Guess it is the more "historic way" to do it, Maybe we check on this hypothesis, that role prompting decreased with year of pub
